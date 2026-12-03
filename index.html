@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta name="description" content="Aditya's developer portfolio — projects, skills, and learning journey in full-stack development.">
+  <title>Aditya | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Aditya home"><span class="brand-mark">A</span><span>aditya<span class="accent">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT · DEVELOPER IN PROGRESS</div>
+        <h1>Building ideas<br>into <span class="gradient-text">real things.</span></h1>
+        <p class="hero-lead">I'm Aditya — a computer science student exploring full-stack development and creating useful projects one step at a time.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↗</span></a><a class="text-link" href="#contact">Get in touch <span>→</span></a></div>
+        <div class="hero-meta"><span>📍 India</span><span class="meta-line"></span><span>Open to learning & collaboration</span></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Abstract decorative 3D orb">
+        <div class="orb-halo"></div><div class="orb"><div class="orb-core"></div><i class="orb-ring ring-a"></i><i class="orb-ring ring-b"></i><i class="orb-ring ring-c"></i></div>
+        <div class="floating-tag tag-top"><span class="tag-icon">⌘</span> Curious by nature</div>
+        <div class="floating-tag tag-bottom"><span class="tag-pulse"></span> Always building</div>
+        <div class="art-caption">LEARN · BUILD · IMPROVE</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Learning today.<br><span class="muted">Creating for tomorrow.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-copy reveal"><p class="large-copy">I enjoy turning concepts into practical applications and understanding how things work behind the screen.</p><p>I'm currently strengthening my programming and web development fundamentals while building projects that help me learn through practice. I value clean interfaces, thoughtful problem-solving, and steady progress.</p><a class="inline-link" href="#contact">Connect with me <span>↗</span></a></div>
+        <div class="about-facts reveal"><div class="fact"><span class="fact-number">01</span><div><h3>Student mindset</h3><p>Learning computer science and software development.</p></div></div><div class="fact"><span class="fact-number">02</span><div><h3>Hands-on learner</h3><p>Building projects to turn theory into experience.</p></div></div><div class="fact"><span class="fact-number">03</span><div><h3>Future focused</h3><p>Growing toward full-stack development.</p></div></div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap projects-section" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">02 / SELECTED WORK</p><h2>Projects with <span class="gradient-text">purpose.</span></h2><p class="section-intro">A few things I've been working on — each one is part of my learning journey.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-featured reveal"><div class="project-visual vitalis-visual"><div class="vitalis-orbit orbit-one"></div><div class="vitalis-orbit orbit-two"></div><div class="vitalis-center">V<span>+</span></div><div class="visual-label">WELLNESS · TRACKING · INSIGHTS</div></div><div class="project-info"><div class="project-topline"><span class="project-type">01 / FULL-STACK PROJECT</span><span class="project-status status-complete">COMPLETED</span></div><h3>Vitalis</h3><p>A BMI-based nutrition and wellness platform with food recommendations, progress tracking, and a responsive user experience.</p><div class="tags"><span>React.js</span><span>Node.js</span><span>SQL</span></div><a class="project-link" href="https://vitalis-bmi-fitness.floot.app/" target="_blank" rel="noreferrer">Project overview <span>↗</span></a></div></article>
+        <article class="project-card reveal"><div class="project-visual aura-visual"><div class="aura-rings"><i></i><i></i><i></i><b>A</b></div><div class="visual-label">VOICE · ASSISTANT · AUTOMATION</div></div><div class="project-info"><div class="project-topline"><span class="project-type">02 / ANDROID PROJECT</span><span class="project-status status-progress">IN DEVELOPMENT</span></div><h3>Aura</h3><p>A personal assistant concept focused on voice interaction, useful phone actions, and a clean futuristic interface.</p><div class="tags"><span>Kotlin</span><span>Android</span><span>Automation</span></div><a class="project-link" href="https://github.com/aditya14325/Aura-Android" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap skills-section" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">03 / TOOLKIT</p><h2>Tools I'm <span class="muted">working with.</span></h2><p class="section-intro">My current learning stack — skills grow with every project.</p></div>
+      <div class="skills-panel reveal"><div class="skill-group"><h3>FRONTEND</h3><div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span></div></div><div class="skill-group"><h3>BACKEND & DATA</h3><div class="skill-list"><span>Python</span><span>Node.js</span><span>SQL</span></div></div><div class="skill-group"><h3>PROGRAMMING & TOOLS</h3><div class="skill-list"><span>Java</span><span>Git</span><span>GitHub</span><span>VS Code</span></div></div><div class="learning-note"><span class="note-spark">✳</span><p><strong>Currently focused on:</strong> strengthening JavaScript, Python, and full-stack development fundamentals.</p></div></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="section-wrap contact-inner reveal"><p class="eyebrow">04 / CONTACT</p><h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2><p>I'm always interested in learning, sharing ideas, and connecting with people who build useful things.</p><div class="contact-actions"><a class="button button-primary" href="mailto:YOUR_EMAIL@example.com">Email me <span>↗</span></a><a class="button button-outline" href="https://github.com/aditya14325" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a class="button button-outline" href="YOUR_LINKEDIN_URL" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a></div><p class="contact-hint">Replace the email and LinkedIn placeholders with your real profile details before sharing.</p></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">A</span><span>aditya<span class="accent">.</span></span></a><p>Designed with curiosity. Built with code.</p><span>© <span id="year"></span> Aditya</span></footer>
+</body>
+</html>
